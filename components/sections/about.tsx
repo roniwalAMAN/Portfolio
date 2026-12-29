@@ -8,11 +8,11 @@ export function About() {
     <Section
       id="about"
       eyebrow="About"
-      title="Engineer focused on performance and resiliency"
+      title="Computer Science undergraduate focused on full-stack & AI systems"
       description={bio.summary}
     >
       <div className="grid gap-6 md:grid-cols-3">
-        <Card className="col-span-2 p-6">
+        <Card className="p-6 md:col-span-2">
           <div className="flex flex-col gap-4">
             <div className="inline-flex w-fit items-center gap-2 rounded-full border border-border/70 bg-surface/70 px-3 py-1 text-sm text-muted">
               {bio.location}
@@ -20,7 +20,7 @@ export function About() {
             <ul className="grid gap-3 sm:grid-cols-2">
               {bio.interests.map((interest) => (
                 <li key={interest} className="flex items-start gap-2 text-sm">
-                  <CheckCircle2 className="mt-0.5 h-4 w-4 text-accent" />
+                  <CheckCircle2 className="mt-0.5 h-4 w-4 shrink-0 text-accent" />
                   <span className="text-foreground">{interest}</span>
                 </li>
               ))}
@@ -29,13 +29,18 @@ export function About() {
         </Card>
 
         <Card className="p-6">
-          <div className="grid gap-4">
+          <div className="grid grid-cols-2 gap-3">
             {stats.map((item) => (
-              <div key={item.label} className="rounded-xl border border-border/50 bg-surface/60 p-4">
-                <p className="text-xs uppercase tracking-wide text-muted">
+              <div
+                key={item.label}
+                className="rounded-xl border border-border/50 bg-surface/60 p-3.5"
+              >
+                <p className="text-[11px] uppercase tracking-wide text-muted">
                   {item.label}
                 </p>
-                <p className="text-xl font-semibold">{item.value}</p>
+                <p className="mt-1 text-sm font-semibold leading-snug text-foreground sm:text-base">
+                  {item.value}
+                </p>
               </div>
             ))}
           </div>
@@ -44,4 +49,3 @@ export function About() {
     </Section>
   );
 }
-

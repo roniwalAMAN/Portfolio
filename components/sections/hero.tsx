@@ -11,7 +11,7 @@ export function Hero() {
       <div className="flex-1 space-y-6">
         <div className="inline-flex items-center gap-2 rounded-full border border-border/70 bg-surface/70 px-3 py-1 text-sm text-muted">
           <Sparkles className="h-4 w-4 text-accent" />
-          Full Stack Web Developer · Real-time Systems · WebRTC
+          B.Tech CSE · IIIT Una · Full Stack &amp; AI Developer
         </div>
         <div className="space-y-4">
           <motion.h1
@@ -20,13 +20,13 @@ export function Hero() {
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.4 }}
           >
-            Building scalable full-stack products with{" "}
+            Building scalable full-stack &amp;{" "}
             <span className="bg-gradient-to-r from-accent to-accent-2 bg-clip-text text-transparent">
-              real-time experiences.
+              AI-powered products.
             </span>
           </motion.h1>
           <p className="max-w-2xl text-lg text-muted sm:text-xl">
-            I'm Aman Roniwal, a Full Stack Web Developer building secure, scalable web applications with real-time collaboration, video calling, and low-latency systems using React, Next.js, WebRTC, Stream SDK, Clerk, and Convex.
+            I&apos;m Aman Roniwal, a B.Tech CSE student at IIIT Una building full-stack, multi-agent AI, and real-time web applications using Next.js, TypeScript, Node.js, FastAPI, PostgreSQL, LangGraph, Gemini AI, WebRTC, Docker, and AWS.
           </p>
         </div>
 
@@ -46,14 +46,14 @@ export function Hero() {
           </LinkButton>
         </div>
 
-        <div className="grid grid-cols-2 gap-4 sm:flex sm:flex-row sm:items-center sm:gap-6">
+        <div className="flex flex-wrap items-center gap-4">
           {[
-            "3+ Years Experience",
-            "99.9% Production Uptime",
-            "<150ms Real-time Latency",
+            "Personal Project Experience",
+            "650+ DSA Problems Solved",
+            "GATE 2026 (CSE)",
           ].map((text) => (
             <div key={text} className="rounded-xl border border-border/70 bg-surface/70 px-4 py-3">
-              <p className="text-lg font-semibold text-foreground">{text}</p>
+              <p className="text-base font-semibold text-foreground sm:text-lg">{text}</p>
             </div>
           ))}
         </div>

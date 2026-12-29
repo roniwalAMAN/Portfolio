@@ -17,18 +17,18 @@ const geistMono = Geist_Mono({
 
 const title = "Aman Roniwal | Full Stack Developer";
 const description =
-  "Full Stack Developer specialized in real-time systems, scalable backends, and performant React/Next.js experiences.";
+  "B.Tech CSE undergraduate at IIIT Una building full-stack, AI-powered, and real-time web applications with Next.js, TypeScript, Node.js, FastAPI, PostgreSQL, LangGraph, and AWS.";
 const ogImage =
   "https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1600&q=80";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://amanroniwal.dev"),
+  metadataBase: new URL("https://amanroniwal.in"),
   title,
   description,
   openGraph: {
     title,
     description,
-    url: "https://amanroniwal.dev",
+    url: "https://amanroniwal.in",
     images: [
       {
         url: ogImage,
@@ -47,7 +47,7 @@ export const metadata: Metadata = {
     images: [ogImage],
   },
   alternates: {
-    canonical: "https://amanroniwal.dev",
+    canonical: "https://amanroniwal.in",
   },
 };
 
